@@ -1,0 +1,19 @@
+{
+  "name": "Classic",
+  "author": "moi",
+  "tileSize": 16,
+  "tiles": {
+    "hidden": "moss_block.png",
+    "revealed": "dirt_path_top.png",
+    "flag": "target_top.png",
+    "mine": "tnt_side.png",
+    "1": "numbers/1.png",
+    "2": "numbers/2.png",
+    "3": "numbers/3.png",
+    "4": "numbers/4.png",
+    "5": "numbers/5.png",
+    "6": "numbers/6.png",
+    "7": "numbers/7.png",
+    "8": "numbers/8.png"
+  }
+}
